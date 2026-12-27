@@ -16,7 +16,7 @@
 <a href="https://www.linkedin.com/in/srinidhi-s-joshi/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>&nbsp;
-<a href="https://portfolio-ten-delta-m9ault9gtv.vercel.app/">
+<a href="https://portfoliov2-psi-gray.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-00F5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>&nbsp;
 <a href="mailto:srinidhisjoshi78@gmail.com">
